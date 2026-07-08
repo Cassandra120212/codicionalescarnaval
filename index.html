@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operator Carnival</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="flags"></div>
+
+  <main class="app">
+    <header class="hero">
+      <div>
+        <p class="kicker">JavaScript básico</p>
+        <h1>🎪 Operator Carnival</h1>
+        <p class="subtitle">
+          Elige el operador correcto para completar cada reto. Practica operadores matemáticos,
+          comparaciones y operadores lógicos.
+        </p>
+      </div>
+
+      <div class="ticket-board">
+        <span>🎟️</span>
+        <strong id="tickets">0</strong>
+        <small>tickets</small>
+      </div>
+    </header>
+
+    <section class="layout">
+      <aside class="booth">
+        <h2>Rondas</h2>
+        <div id="roundMap" class="round-map"></div>
+
+        <div class="legend">
+          <h3>Operadores</h3>
+          <p><b>+</b> suma</p>
+          <p><b>-</b> resta</p>
+          <p><b>/</b> división</p>
+          <p><b>%</b> residuo</p>
+          <p><b>&&</b> AND / y</p>
+          <p><b>||</b> OR / o</p>
+          <p><b>!</b> NOT / no</p>
+        </div>
+
+        <button id="resetBtn" class="reset-btn" type="button">Reiniciar</button>
+      </aside>
+
+      <section class="game-card">
+        <div class="top">
+          <div>
+            <p class="round-pill">Ronda <span id="round">1</span> de <span id="total">20</span></p>
+            <h2 id="title">Cargando...</h2>
+          </div>
+          <div id="mascot" class="mascot">🎯</div>
+        </div>
+
+        <div class="carnival-scene" id="scene">
+          <div class="stand">
+            <div class="awning">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="sign" id="category">Operador</div>
+            <div class="prize-row">
+              <span>🧸</span>
+              <span>⭐</span>
+              <span>🍿</span>
+              <span>🎈</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="challenge">
+          <h3>Reto</h3>
+          <p id="instruction"></p>
+
+          <div class="expression">
+            <span id="before"></span>
+            <button id="blank" class="blank" type="button">?</button>
+            <span id="after"></span>
+          </div>
+
+          <p class="goal">Debe dar: <strong id="goal"></strong></p>
+        </div>
+
+        <div class="operator-bank">
+          <h3>Elige un operador</h3>
+          <div id="operatorButtons" class="operator-buttons"></div>
+        </div>
+
+        <div id="feedback" class="feedback">Selecciona un operador y dale a comprobar.</div>
+
+        <div class="actions">
+          <button id="hintBtn" class="hint-btn" type="button">Pista</button>
+          <button id="checkBtn" class="check-btn" type="button">Comprobar</button>
+          <button id="nextBtn" class="next-btn hidden" type="button">Siguiente</button>
+        </div>
+
+        <div class="progress">
+          <div id="progressBar"></div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <div id="confetti" class="confetti"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
